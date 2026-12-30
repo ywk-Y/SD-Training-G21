@@ -9,7 +9,7 @@
 | 姓名 | GitHub 用户名 | 角色 | 负责范围 |
 |---|---|---|---|
 | 袁文康 | @ywk-Y | 组长 | 需求、架构、review |
-| （组员） | @zsh66-ZD | 组员 | 实现、测试 |
+| zsh66-ZD | @zsh66-ZD | 组员 | 实现、测试 |
 
 > 每人只用自己的 GitHub 账号，绝不共号；提交前确认 `git config user.email` 与 GitHub 验证邮箱一致，否则 commit 不归到自己名下。
 
